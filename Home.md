@@ -1,10 +1,10 @@
 Welcome to JSFarm, the renderfarm that runs in your browser!
 
-For a list of common questions, [[click here|FAQ]].
-
 If you just want to help others render pretty pictures, [click here](http://feephome.no-ip.org/~feep/lop/jsfarm/), then click "Connect".
+
 Be aware that this will allow other peers to use your computer for rendering tasks.
-See the FAQ on why I think this is safe.
+
+For a list of common questions, like why I think this is safe, [[click here|FAQ]].
 
 For an introduction to using JSFarm, [[click here|Introduction]].
 
