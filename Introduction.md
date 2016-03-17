@@ -1,3 +1,5 @@
+## Status Bar
+
 The Status Bar at the top manages the operation of the site.
 
 When you click "Connect", your browser will start up two background threads to run work on. It will also connect to the peer server and indicate that it is accepting work.
@@ -9,6 +11,10 @@ The "Server" field contains the peer.js server URL. It should normally be left a
 "Threads" determines the number of background threads you are dedicating to the network. Note that you should not choose a number that is greater than the amount of processor cores in your system, as doing so will reduce your efficiency.
 
 "Label" is the label that is displayed to other peers when you help them render a scene or vice versa. Labels do not need to be unique. If you leave this field empty, a name will be chosen at random when you connect.
+
+Note that these settings cannot be changed while you are connected.
+
+## Main area
 
 The main area is divided into three areas - the Editor pane, the Render pane, and the Console.
 
