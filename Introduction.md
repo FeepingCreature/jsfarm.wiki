@@ -34,7 +34,7 @@ The "Quality" field configures the amount of samples rendered per pixel. This is
 
 ### Render pane
 
-The Render pane shows the output and progress of the current render. Data is shown as it is computed. When the render is configured to be larger than 512x512, you can click the Render pane to zoom in.
+The Render pane shows the output and progress of the current render. Data is shown as it is computed. When the render is configured to be larger than 512x512, you can click on the image to zoom in.
 
 Click "Progress" at the top to see an overlay showing general progress and estimated time to completion, as well as the peers that are helping you render the image. Note that time to completion may vary depending on how busy your peers are.
 
