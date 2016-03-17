@@ -38,7 +38,7 @@ The Render pane shows the output and progress of the current render. Data is sho
 
 Click "Progress" at the top to see an overlay showing general progress and estimated time to completion, as well as the peers that are helping you render the image. Note that time to completion may vary depending on how busy your peers are.
 
-When you move your mouse over the rendered image, a field will appear that allows you to upload the current image to imgur. When the upload completes, you will be shown the address of the uploaded image. Press Escape to close this field. Note that the uploaded image is added to your address bar, so when you link people your scene, the image is loaded from imgur instead of needing to be rerendered.
+When you move your mouse over the rendered image, a button will appear to let you upload the current shown image to imgur. When the upload completes, you will be shown the address of the uploaded image. Press Escape to close this field. Note that the uploaded image is added to your address bar, so when you link people your scene, the image is loaded from imgur instead of needing to be rerendered.
 
 ### Console
 
