@@ -10,4 +10,4 @@ For an introduction to using JSFarm, [[click here|Introduction]].
 
 For Renderlisp language docs, [[click here|Renderlisp]].
 
-To create your own scene, [click here](http://feephome.no-ip.org/~feep/lop/jsfarm/#gist=6be1c15de7b9cceac747383f02e20734aa3bef76,https://gist.github.com/71d8b17e16fb11498815;image=http://i.imgur.com/NAGOIRf.png) for a "Hello World" scene.
+To create your own scene, [click here](http://feephome.no-ip.org/~feep/lop/jsfarm/#gist=fa5992d0ceac842fface05cdd901a3d25cb45bb8,https://gist.github.com/d407324943499792b95b) for an empty scene.
